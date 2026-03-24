@@ -1,0 +1,12 @@
+[
+  {
+    "name": "STCSR",
+    "enabled": true,
+    "schedule": {
+      "days_of_week": ["monday", "thursday"],
+      "hour": 15,
+      "minute": 0
+    },
+    "description": "Downloads the latest Schwab Trader Client Sentiment Report PDF and extracts quarterly sentiment data to Excel"
+  }
+]
